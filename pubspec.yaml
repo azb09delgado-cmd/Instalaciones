@@ -1,0 +1,26 @@
+name: instalaciones
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  cupertino_icons: ^1.0.8
+  # Esta es la que permite que funcione en Windows/Escritorio
+  sqflite_common_ffi: ^2.3.0 
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  # Corregido a una versión estable
+  flutter_lints: ^3.0.0 
+
+flutter:
+  uses-material-design: true
